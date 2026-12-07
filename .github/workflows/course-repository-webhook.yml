@@ -93,6 +93,12 @@ jobs:
               --write-out '%{http_code}' \
               "${WEBHOOK_URL}")"; then
             echo "Course-platform webhook request failed (curl error)." >&2
+            # Log only the hostname (never the path/query, which may be secret)
+            # so DNS/TLS failures are diagnosable from the log.
+            webhook_host="${WEBHOOK_URL#*://}"
+            webhook_host="${webhook_host%%[/?#]*}"
+            webhook_host="${webhook_host##*@}"
+            echo "Target host: ${webhook_host}" >&2
             echo "HTTP status: ${http_code:-unknown}" >&2
             echo "Response body (first 2000 bytes):" >&2
             head -c 2000 "${response_body}" >&2 || true
