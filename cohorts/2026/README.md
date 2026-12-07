@@ -2,10 +2,10 @@
 
 The cohort starts on 14 September 2026.
 
-* [Register here](https://courses.datatalks.club/register/ml-zoomcamp/)
-* [Course management platform](https://courses.datatalks.club/ml-zoomcamp-2026/)
+* [Register here](https://datatalks.club/courses/ml-zoomcamp#register)
+* [Course management platform](https://datatalks.club/courses/ml-zoomcamp/2026)
 * [FAQ](https://datatalks.club/faq/machine-learning-zoomcamp.html)
-* [Leaderboard](https://courses.datatalks.club/ml-zoomcamp-2026/leaderboard)
+* [Leaderboard](https://datatalks.club/courses/ml-zoomcamp-2026/leaderboard)
 
 The 2026 homework uses reviewed, checksummed data and reference artifacts. The
 tabular assignments use the generated release under `data/`; deployment,
@@ -21,7 +21,7 @@ for examples and the submission process.
 
 ### Deadlines
 
-All deadlines are on Mondays at 23:00 UTC. Submit everything on the [course platform](https://courses.datatalks.club/ml-zoomcamp-2026/).
+All deadlines are on Mondays at 23:00 UTC. Submit everything on the [course platform](https://datatalks.club/courses/ml-zoomcamp/2026).
 
 | Module | Deadline |
 |--------|----------|

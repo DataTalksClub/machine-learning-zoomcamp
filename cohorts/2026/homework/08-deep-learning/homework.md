@@ -293,7 +293,7 @@ My repo: <LINK>
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw08>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw08>.
 
 Include the two history JSON files or a link to the notebook/script that
 produced them. Numeric answers must use the precision and tolerance stated in
