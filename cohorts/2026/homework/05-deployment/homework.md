@@ -214,7 +214,7 @@ My repo: <LINK>
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw05>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw05>.
 
 Submit numeric probabilities to three decimal places. The tolerance is part of
 the grading policy, so numeric answers use the stated tolerance.

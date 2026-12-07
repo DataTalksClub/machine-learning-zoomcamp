@@ -224,7 +224,7 @@ My repo: <LINK>
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw09>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw09>.
 
 Numeric answers use the precision and tolerance stated in each question. There
 numeric answers use the tolerance stated in each question.

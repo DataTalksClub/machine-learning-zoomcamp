@@ -2,10 +2,10 @@
 
 * [Pre-course Q&A session](https://www.youtube.com/watch?v=ph1PxZIkz1o)
 * [Launch stream with course overview](https://www.youtube.com/watch?v=z064DoidiKg)
-* [Course management platform](https://courses.datatalks.club/ml-zoomcamp-2025/)
+* [Course management platform](https://datatalks.club/courses/ml-zoomcamp/2025)
 * [FAQ](https://datatalks.club/faq/machine-learning-zoomcamp.html)
 * [Course Playlist: Only 2025 Live videos & homeworks](https://www.youtube.com/playlist?list=PL3MmuxUbc_hJoui-E7wf2r5wWgET3MMZt)
-* [Leaderboard](https://courses.datatalks.club/ml-zoomcamp-2025/leaderboard)
+* [Leaderboard](https://datatalks.club/courses/ml-zoomcamp-2025/leaderboard)
 
 ### Syllabus
 

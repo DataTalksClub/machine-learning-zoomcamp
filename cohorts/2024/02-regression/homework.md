@@ -145,5 +145,5 @@ Options:
 
 ## Submit the results
 
-* Submit your results here: https://courses.datatalks.club/ml-zoomcamp-2024/homework/hw02
+* Submit your results here: https://datatalks.club/courses/ml-zoomcamp-2024/homework/hw02
 * If your answer doesn't match options exactly, select the closest one. If the answer is exactly in between two options, select the higher value.

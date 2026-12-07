@@ -4,7 +4,7 @@ This guide is based on [Alexey's video guide](https://www.loom.com/share/4f5c155
 
 ## Submitting Your Project
 
-1. Go to your course page on the course platform: https://courses.datatalks.club/
+1. Go to your course page on the course platform: https://datatalks.club/courses
 2. Open the **project submission form**.
 3. Prepare your materials:
 

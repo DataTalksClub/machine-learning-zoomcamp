@@ -243,7 +243,7 @@ My repo: <LINK>
 ## Submit the results
 
 Submit the results here:
-<https://courses.datatalks.club/ml-zoomcamp-2026/homework/hw10>.
+<https://datatalks.club/courses/ml-zoomcamp-2026/homework/hw10>.
 
 Numeric probabilities use the tolerance
 stated above; environment versions and live HPA observations are not graded.
