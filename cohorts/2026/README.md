@@ -25,15 +25,15 @@ All deadlines are on Mondays at 23:00 UTC. Submit everything on the [course plat
 
 | Module | Deadline |
 |--------|----------|
-| 1. Introduction to Machine Learning | 21 September 2026 |
-| 2. Machine Learning for Regression | 28 September 2026 |
-| 3. Machine Learning for Classification | 5 October 2026 |
-| 4. Evaluation Metrics for Classification | 12 October 2026 |
-| 5. Deploying Machine Learning Models | 19 October 2026 |
-| 6. Decision Trees and Ensemble Learning | 26 October 2026 |
-| 8. Neural Networks and Deep Learning | 23 November 2026 |
-| 9. Serverless Deep Learning | 30 November 2026 |
-| 10. Kubernetes and TensorFlow Serving | 7 December 2026 |
+| 1. Introduction to Machine Learning | 28 September 2026 |
+| 2. Machine Learning for Regression | 5 October 2026 |
+| 3. Machine Learning for Classification | 12 October 2026 |
+| 4. Evaluation Metrics for Classification | 19 October 2026 |
+| 5. Deploying Machine Learning Models | 26 October 2026 |
+| 6. Decision Trees and Ensemble Learning | 2 November 2026 |
+| 8. Neural Networks and Deep Learning | 30 November 2026 |
+| 9. Serverless Deep Learning | 7 December 2026 |
+| 10. Kubernetes and TensorFlow Serving | 14 December 2026 |
 
 Projects have two deadlines: one for submitting your own project, and one for reviewing three projects from other students. Skipping the peer reviews fails the project.
 
