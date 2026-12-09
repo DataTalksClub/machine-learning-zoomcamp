@@ -21,7 +21,7 @@ for examples and the submission process.
 
 ### Deadlines
 
-All deadlines are on Mondays at 23:00 UTC. Submit everything on the [course platform](https://datatalks.club/courses/ml-zoomcamp/2026).
+Deadlines are at 23:00 UTC, on Mondays except the midterm peer review (Wednesday 25 November). Submit everything on the [course platform](https://datatalks.club/courses/ml-zoomcamp/2026).
 
 | Module | Deadline |
 |--------|----------|
@@ -39,7 +39,7 @@ Projects have two deadlines: one for submitting your own project, and one for re
 
 | Project | Submission | Peer review |
 |---------|------------|-------------|
-| Midterm | 9 November 2026 | 16 November 2026 |
+| Midterm | 16 November 2026 | 25 November 2026 |
 | Capstone 1 | 4 January 2027 | 11 January 2027 |
 | Capstone 2 | 18 January 2027 | 25 January 2027 |
 
