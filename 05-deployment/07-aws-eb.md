@@ -152,7 +152,7 @@ The deployed service is publicly accessible. In a production environment, it's c
 
 8.  **Terminate the Service:**
 
-```bash
+    ```bash
     eb terminate churn-serving-env
     ```
 This command terminates the Elastic Beanstalk environment and removes all associated resources.
