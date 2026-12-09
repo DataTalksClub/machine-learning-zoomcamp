@@ -22,9 +22,9 @@ cohorts:
     content: cohorts/2021
     legacy: true
 description: |
-  Machine Learning Zoomcamp is a free course on machine learning engineering. You learn regression, classification, and model evaluation, then tree-based models and deep learning. Then you deploy your models with FastAPI, Docker, AWS Lambda, and Kubernetes. The second half of the course has a midterm project and a capstone project.
+  Machine Learning Zoomcamp is a free course on machine learning engineering. You learn regression, classification, and model evaluation, then tree-based models and deep learning. Then you deploy your models with FastAPI, Docker, AWS Lambda, and Kubernetes. In the second half of the course, you do a midterm project and a capstone project.
 
-  You learn the theory when a problem calls for it, and most of the work is writing code. All materials stay available for self-paced study between cohorts.
+  You learn the theory when a problem needs it, and most of the work is writing code. All materials stay available for self-paced study between cohorts.
 outcome: Build, evaluate, and deploy machine learning models, from regression to deep learning.
 starting_point: You have programming experience and want to move into machine learning engineering.
 prerequisites: You have at least one year of programming experience and are comfortable using the command line.
@@ -32,7 +32,7 @@ progression:
   - heading: Start with basic programming skills
     description: You can program and want to build machine learning models beyond notebook experiments.
   - heading: Practice regression, classification and deep learning
-    description: You also learn model selection and deploy models with FastAPI, Docker, AWS Lambda, and Kubernetes.
+    description: You learn model selection and deploy models with FastAPI, Docker, AWS Lambda, and Kubernetes.
   - heading: Finish with a deployed machine learning model
     description: You build a project that trains a model and deploys it as a web service.
 urls:
