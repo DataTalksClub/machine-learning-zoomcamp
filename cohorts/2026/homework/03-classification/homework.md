@@ -130,28 +130,24 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 3 of Machine Learning Zoomcamp 2026!
-
-I built a lead-scoring classifier and learned how mutual information, one-hot
-encoding, feature elimination, and regularization affect logistic regression.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 3 of Machine Learning Zoomcamp 2026!
+>
+> I built a lead-scoring classifier and learned how mutual information, one-hot
+> encoding, feature elimination, and regularization affect logistic regression.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Built a lead-scoring classifier in Module 3 of #mlzoomcamp.
-
-✅ Compared categorical features with mutual information
-✅ Trained logistic regression with one-hot encoding
-✅ Tested feature removal and regularization
-
-My repo: <LINK>
-```
+> Built a lead-scoring classifier in Module 3 of #mlzoomcamp.
+>
+> ✅ Compared categorical features with mutual information\
+> ✅ Trained logistic regression with one-hot encoding\
+> ✅ Tested feature removal and regularization
+>
+> My repo: [LINK]
 
 ## Submit the results
 

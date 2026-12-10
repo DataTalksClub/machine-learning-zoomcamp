@@ -216,29 +216,25 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 10 of Machine Learning Zoomcamp 2026!
-
-I deployed a lead-scoring API to Kubernetes with kind, loaded a local image,
-exposed the service with port-forwarding, and configured an HPA with explicit
-replica bounds.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 10 of Machine Learning Zoomcamp 2026!
+>
+> I deployed a lead-scoring API to Kubernetes with kind, loaded a local image,
+> exposed the service with port-forwarding, and configured an HPA with explicit
+> replica bounds.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Deployed an ML API to Kubernetes in Module 10 of #mlzoomcamp.
-
-✅ Loaded the image into kind
-✅ Exposed the service with port-forwarding
-✅ Configured and inspected an HPA
-
-My repo: <LINK>
-```
+> Deployed an ML API to Kubernetes in Module 10 of #mlzoomcamp.
+>
+> ✅ Loaded the image into kind\
+> ✅ Exposed the service with port-forwarding\
+> ✅ Configured and inspected an HPA
+>
+> My repo: [LINK]
 
 ## Submit the results
 

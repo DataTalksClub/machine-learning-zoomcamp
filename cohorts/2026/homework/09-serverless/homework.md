@@ -197,29 +197,25 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 9 of Machine Learning Zoomcamp 2026!
-
-I ran a checksummed ONNX image model locally, reproduced its preprocessing,
-wrapped it in an AWS Lambda-compatible handler, and invoked the Lambda
-container without needing a cloud account.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 9 of Machine Learning Zoomcamp 2026!
+>
+> I ran a checksummed ONNX image model locally, reproduced its preprocessing,
+> wrapped it in an AWS Lambda-compatible handler, and invoked the Lambda
+> container without needing a cloud account.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Ran serverless ML locally in Module 9 of #mlzoomcamp.
-
-✅ Reproduced ONNX preprocessing
-✅ Tested the Lambda-compatible handler
-✅ Invoked the container locally
-
-My repo: <LINK>
-```
+> Ran serverless ML locally in Module 9 of #mlzoomcamp.
+>
+> ✅ Reproduced ONNX preprocessing\
+> ✅ Tested the Lambda-compatible handler\
+> ✅ Invoked the container locally
+>
+> My repo: [LINK]
 
 ## Submit the results
 
