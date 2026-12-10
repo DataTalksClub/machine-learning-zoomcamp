@@ -182,29 +182,25 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 6 of Machine Learning Zoomcamp 2026!
-
-I compared decision trees, random forests, and XGBoost for car fuel-efficiency
-regression, then tuned tree depth, forest size, and learning rate.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 6 of Machine Learning Zoomcamp 2026!
+>
+> I compared decision trees, random forests, and XGBoost for car fuel-efficiency
+> regression, then tuned tree depth, forest size, and learning rate.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Compared tree ensembles in Module 6 of #mlzoomcamp.
-
-🌳 Decision tree
-🌲 Random forest
-⚡ XGBoost
-📉 Tuned the validation RMSE
-
-My repo: <LINK>
-```
+> Compared tree ensembles in Module 6 of #mlzoomcamp.
+>
+> 🌳 Decision tree\
+> 🌲 Random forest\
+> ⚡ XGBoost\
+> 📉 Tuned the validation RMSE
+>
+> My repo: [LINK]
 
 ## Submit the results
 

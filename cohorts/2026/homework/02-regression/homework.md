@@ -160,28 +160,24 @@ ideas and examples.
 
 ### Example post for LinkedIn
 
-```text
-🚀 Completed Module 2 of Machine Learning Zoomcamp 2026!
-
-I trained a car fuel-efficiency regression model and compared missing-value
-strategies, regularization values, and split-seed stability.
-
-My repo: <LINK>
-
-#mlzoomcamp @Alexey Grigorev
-```
+> 🚀 Completed Module 2 of Machine Learning Zoomcamp 2026!
+>
+> I trained a car fuel-efficiency regression model and compared missing-value
+> strategies, regularization values, and split-seed stability.
+>
+> My repo: [LINK]
+>
+> #mlzoomcamp @Alexey Grigorev
 
 ### Example post for X
 
-```text
-Built a car fuel-efficiency regression model in Module 2 of #mlzoomcamp.
-
-✅ Compared missing-value strategies
-✅ Tuned regularization
-✅ Measured how the split seed changes RMSE
-
-My repo: <LINK>
-```
+> Built a car fuel-efficiency regression model in Module 2 of #mlzoomcamp.
+>
+> ✅ Compared missing-value strategies\
+> ✅ Tuned regularization\
+> ✅ Measured how the split seed changes RMSE
+>
+> My repo: [LINK]
 
 ## Submit the results
 
