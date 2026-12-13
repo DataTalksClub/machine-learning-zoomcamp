@@ -24,7 +24,7 @@ def load_data():
 
     df.columns = df.columns.str.lower().str.replace(' ', '_')
 
-    categorical_columns = list(df.dtypes[df.dtypes == 'object'].index)
+    categorical_columns = list(df.select_dtypes(include=['object', 'string']).columns)
 
     for c in categorical_columns:
         df[c] = df[c].str.lower().str.replace(' ', '_')
