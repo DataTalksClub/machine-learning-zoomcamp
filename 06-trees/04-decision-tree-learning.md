@@ -92,15 +92,15 @@ the group sizes:
 
 ```text
 T    decision LEFT   impurity LEFT   decision RIGHT  impurity RIGHT  AVG
-0    default         0%              ok              43%             21%
-2000 default         0%              ok              33%             16%
-3000 default         0%              ok              20%             10%
+0    default         0%              ok              43%             37.5%
+2000 default         0%              ok              33%             25%
+3000 default         0%              ok              20%             12.5%
 4000 default         25%             ok              25%             25%
 5000 default         50%             ok              50%             50%
-8000 default         43%             ok              0%              21%
+8000 default         43%             ok              0%              37.5%
 ```
 
-The best threshold is `T = 3000`: the average impurity is only 10%. So
+The best threshold is `T = 3000`: the average impurity is only 12.5%. So
 the best split for this column is `assets > 3000`.
 
 ```text
@@ -157,8 +157,8 @@ for feature, Ts in thresholds.items():
     print('#####################')
 ```
 
-For `debt`, the best split gives an average impurity of 16% - worse
-than the 10% we got with `assets`. So the best split overall is still
+For `debt`, the best split gives an average impurity of 25% - worse
+than the 12.5% we got with `assets`. So the best split overall is still
 `assets > 3000`. With more features we would simply add more rows to
 this comparison.
 
