@@ -101,18 +101,17 @@ spaces with underscores:
 ```python
 df.columns = df.columns.str.lower().str.replace(' ', '_')
 
-categorical_columns = list(df.dtypes[df.dtypes == 'object'].index)
+categorical_columns = list(df.select_dtypes(include=['object', 'string']).columns)
 
 for c in categorical_columns:
     df[c] = df[c].str.lower().str.replace(' ', '_')
 ```
 
-First we normalize the column names. Then we select all columns with
-the `object` dtype - in pandas this usually means strings - and apply
-the same transformation to their values. This is exactly what we did in
-the car-price project in the previous module. After this, values like
-`Electronic check` become `electronic_check` and `Month-to-month`
-stays `month-to-month`, but without the space.
+First we normalize the column names. Then we select text columns:
+pandas used to read them as `object`, while pandas 3 reads them as
+`str` by default. Selecting both `object` and `string` works with either
+version. Otherwise `Yes` can stay uppercase, and comparing it to
+`'yes'` later would turn every churn label into zero.
 
 ## Fixing the totalcharges column
 
@@ -126,7 +125,7 @@ Two things stand out:
 
 - `seniorcitizen` is `int64` - it is stored as 0/1 instead of yes/no.
   That's fine, we will treat it as a categorical variable later.
-- `totalcharges` is `object` - a string column - although it clearly
+- `totalcharges` is a string column (`object` or `str`) although it clearly
   contains numbers.
 
 Let's try to convert it to numbers:
