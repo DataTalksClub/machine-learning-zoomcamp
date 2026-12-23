@@ -152,4 +152,4 @@ The deadline for submitting is 22 November, 17:00 CET. After that, the form will
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 8: Neural Networks and Deep Learning](./)
-* Previous: [Explore more](14-explore-more.md)
+* Previous: [Explore more](../../../08-deep-learning/14-explore-more.md)

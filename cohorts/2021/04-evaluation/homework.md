@@ -161,4 +161,4 @@ The deadline for submitting is 04 October 2021, 17:00 CET. After that, the form 
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 4: Evaluation Metrics for Classification](./)
-* Previous: [Explore more](09-explore-more.md)
+* Previous: [Explore more](../../../04-evaluation/09-explore-more.md)
