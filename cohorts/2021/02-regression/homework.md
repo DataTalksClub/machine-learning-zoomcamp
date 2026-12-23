@@ -112,4 +112,4 @@ The deadline for submitting is 20 September 2021, 17:00 CET. After that, the for
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 2: Machine Learning for Regression](./)
-* Previous: [Explore more](17-explore-more.md)
+* Previous: [Explore more](../../../02-regression/17-explore-more.md)
