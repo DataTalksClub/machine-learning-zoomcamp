@@ -27,6 +27,12 @@ You can do it with wget:
 wget https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/car_fuel_efficiency_2026.csv
 ```
 
+In Windows PowerShell, run:
+
+```powershell
+curl.exe -f -L -O https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/car_fuel_efficiency_2026.csv
+```
+
 Or just open it with your browser and click "Save as...".
 
 Now read it with Pandas.

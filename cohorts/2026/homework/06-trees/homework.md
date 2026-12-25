@@ -4,6 +4,8 @@
 > This homework uses the pinned 2026 car fuel-efficiency release in the course
 > repository. The plan and report are available in `cohorts/2026/data/`.
 
+The reference answers use scikit-learn 1.7.2.
+
 
 ### Dataset
 
@@ -14,6 +16,12 @@ You can do it with wget:
 
 ```bash
 wget https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/car_fuel_efficiency_2026.csv
+```
+
+In Windows PowerShell, run:
+
+```powershell
+curl.exe -f -L -O https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/car_fuel_efficiency_2026.csv
 ```
 
 The goal of this homework is to create a regression model for predicting the car fuel efficiency (column `'fuel_efficiency_mpg'`).

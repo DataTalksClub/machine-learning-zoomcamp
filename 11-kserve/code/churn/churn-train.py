@@ -12,7 +12,7 @@ df = pd.read_csv(url)
 
 df.columns = df.columns.str.lower().str.replace(' ', '_')
 
-categorical_columns = list(df.dtypes[df.dtypes == 'object'].index)
+categorical_columns = df.select_dtypes(include=['object', 'string']).columns.tolist()
 
 for c in categorical_columns:
     df[c] = df[c].str.lower().str.replace(' ', '_')

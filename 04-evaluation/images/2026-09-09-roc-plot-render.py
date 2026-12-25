@@ -69,7 +69,7 @@ def prepare_predictions(data_path: Path) -> tuple[np.ndarray, np.ndarray]:
 
     df = pd.read_csv(data_path)
     df.columns = df.columns.str.lower().str.replace(" ", "_")
-    categorical_columns = list(df.dtypes[df.dtypes == "object"].index)
+    categorical_columns = df.select_dtypes(include=["object", "string"]).columns.tolist()
     for column in categorical_columns:
         df[column] = df[column].str.lower().str.replace(" ", "_")
 

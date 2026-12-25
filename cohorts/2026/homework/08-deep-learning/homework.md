@@ -8,18 +8,43 @@ can change a model's behavior.
 
 ## Dataset
 
-Download the fixed archive:
+From the root of your course repository checkout, enter the homework folder:
+
+```bash
+cd cohorts/2026/homework/08-deep-learning
+```
+
+Run the download, setup, and training commands from this folder. Download
+the fixed archive and check its SHA-256 hash:
 
 ```bash
 wget https://github.com/SVizor42/ML_Zoomcamp/releases/download/straight-curly-data/data.zip
 sha256sum data.zip
-unzip -q data.zip
+```
+
+In Windows PowerShell, run:
+
+```powershell
+curl.exe -f -L -O https://github.com/SVizor42/ML_Zoomcamp/releases/download/straight-curly-data/data.zip
+Get-FileHash -Algorithm SHA256 data.zip
 ```
 
 The checksum must be:
 
 ```text
 9e53453e3017502f22860cb08558f0cdb343e102fb61feab75960616185e7d67  data.zip
+```
+
+Once the hash matches, extract the archive:
+
+```bash
+unzip -q data.zip
+```
+
+In Windows PowerShell, run:
+
+```powershell
+Expand-Archive -Path data.zip -DestinationPath .
 ```
 
 The archive contains a fixed training split and a fixed held-out evaluation
@@ -37,7 +62,9 @@ train/test split and do not augment the held-out evaluation images.
 
 ## Environment
 
-For the reference run, use Python 3.11 and CPU wheels:
+For the reference run, use Python 3.11 and install from
+[`requirements-cpu.txt`](https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/cohorts/2026/homework/08-deep-learning/requirements-cpu.txt)
+in the homework folder:
 
 ```bash
 python -m pip install -r requirements-cpu.txt
@@ -49,9 +76,13 @@ The important CPU wheels are `torch==2.9.0+cpu` and
 baseline. You can experiment on a GPU, but report the CPU run for the numeric
 questions.
 
-The directory also contains `reference_train.py`. After extracting the archive,
-run `python reference_train.py --data-dir data` to produce both history files
-with the complete reference procedure.
+After extracting the archive, run
+[`reference_train.py`](https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/cohorts/2026/homework/08-deep-learning/reference_train.py)
+from the homework folder to produce both history files:
+
+```bash
+python reference_train.py --data-dir data
+```
 
 ## Reproducibility rules
 

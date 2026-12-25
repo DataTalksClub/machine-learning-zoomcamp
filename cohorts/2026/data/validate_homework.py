@@ -104,8 +104,8 @@ def linear_rmse(
 
 def prepare_leads(df: pd.DataFrame):
     features = df.drop(columns=[LEAD_TARGET]).copy()
-    categorical = features.select_dtypes(include=["object"]).columns.tolist()
-    numerical = features.select_dtypes(exclude=["object"]).columns.tolist()
+    categorical = features.select_dtypes(include=["object", "string"]).columns.tolist()
+    numerical = features.select_dtypes(exclude=["object", "string"]).columns.tolist()
     features[categorical] = features[categorical].fillna("NA")
     features[numerical] = features[numerical].fillna(0.0)
     return features, categorical, numerical

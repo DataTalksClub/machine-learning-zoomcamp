@@ -41,6 +41,12 @@ deterministic. Check the artifact before using it:
 sha256sum pipeline.bin
 ```
 
+In Windows PowerShell, run:
+
+```powershell
+Get-FileHash -Algorithm SHA256 pipeline.bin
+```
+
 It must be:
 
 ```text

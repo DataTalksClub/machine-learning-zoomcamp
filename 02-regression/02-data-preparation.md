@@ -115,24 +115,18 @@ df.dtypes
 ```
 
 
-The type we are interested in is object — in pandas, that is how strings are
-stored. It can technically be other objects, but when we read data from a CSV
-file, an object column is nothing else but strings.
-
-To select only the columns of type object, we compare dtypes with 'object'.
-This gives us a series where the values are the types and the index contains
-the column names:
+Pandas 2 typically reads text from a CSV as `object`, while pandas 3 infers
+a string dtype. In this dataset, the object columns contain text.
+Use `select_dtypes` to select columns with either dtype:
 
 ```python
-df.dtypes[df.dtypes == 'object']
+df.select_dtypes(include=['object', 'string'])
 ```
 
-The values are all "object" — we are not interested in them. What we want are
-the names, so we take the index of this series and convert it to a Python
-list. No particular reason, it just looks nicer:
+Use `.columns.tolist()` to get the selected column names as a Python list:
 
 ```python
-strings = list(df.dtypes[df.dtypes == 'object'].index)
+strings = df.select_dtypes(include=['object', 'string']).columns.tolist()
 strings
 ```
 

@@ -18,10 +18,25 @@ curl -fL -o sample.jpeg \
   "https://habrastorage.org/webt/yf/_d/ok/yf_dokzqy3vcritme8ggnzqlvwa.jpeg"
 ```
 
+In Windows PowerShell, run:
+
+```powershell
+$prefix = "https://github.com/alexeygrigorev/large-datasets/releases/download/hairstyle"
+curl.exe -f -L -O "$prefix/hair_classifier_v1.onnx.data"
+curl.exe -f -L -O "$prefix/hair_classifier_v1.onnx"
+curl.exe -f -L -o sample.jpeg "https://habrastorage.org/webt/yf/_d/ok/yf_dokzqy3vcritme8ggnzqlvwa.jpeg"
+```
+
 Verify the files against `asset_manifest.json`:
 
 ```bash
 sha256sum hair_classifier_v1.onnx hair_classifier_v1.onnx.data sample.jpeg
+```
+
+In Windows PowerShell, run:
+
+```powershell
+Get-FileHash -Algorithm SHA256 -Path hair_classifier_v1.onnx, hair_classifier_v1.onnx.data, sample.jpeg
 ```
 
 The ONNX file and its external-data file must remain next to each other with

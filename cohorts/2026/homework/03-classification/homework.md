@@ -14,6 +14,12 @@ Or you can do it with `wget`:
 wget https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/course_lead_scoring_2026.csv
 ```
 
+In Windows PowerShell, run:
+
+```powershell
+curl.exe -f -L -O https://raw.githubusercontent.com/DataTalksClub/machine-learning-zoomcamp/main/cohorts/2026/data/course_lead_scoring_2026.csv
+```
+
 In this dataset our desired target for classification task will be `converted` variable - has the client signed up to the platform or not.
 
 ### Data preparation

@@ -64,9 +64,8 @@ adding augmentations didn't help in the video.
 
 ## Training with augmentations
 
-After experimenting, most of the augmentations above were turned off
-again, and only a few were kept (in this notebook cell the vertical
-flip is commented out as well):
+This notebook cell uses only `preprocess_input`. All augmentations are
+disabled, including the commented-out vertical flip.
 
 ```python
 train_gen = ImageDataGenerator(
