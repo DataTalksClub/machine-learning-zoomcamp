@@ -177,4 +177,4 @@ The deadline for submitting is 10 January 2022, 17:00 CET. After that, the form 
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 10: Kubernetes and TensorFlow Serving](./)
-* Previous: [Explore more](10-explore-more.md)
+* Previous: [Explore more](../../../10-kubernetes/10-explore-more.md)

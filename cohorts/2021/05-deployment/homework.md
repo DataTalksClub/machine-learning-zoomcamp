@@ -89,7 +89,7 @@ What's the probability that this customer is churning?
 
 ## Docker
 
-Install [Docker](06-docker.md). We will use it for the next two questions.
+Install [Docker](../../../05-deployment/06-docker.md). We will use it for the next two questions.
 
 For these questions, I prepared a base image: `agrigorev/zoomcamp-model:3.8.12-slim`. 
 You'll need to use it (see Question 5 for an example).
@@ -188,4 +188,4 @@ docker push agrigorev/zoomcamp-model:3.8.12-slim
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 5: Deploying Machine Learning Models](./)
-* Previous: [Explore more](09-explore-more.md)
+* Previous: [Explore more](../../../05-deployment/09-explore-more.md)

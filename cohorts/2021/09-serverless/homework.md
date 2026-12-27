@@ -182,4 +182,4 @@ docker push agrigorev/zoomcamp-cats-dogs-lambda:v2
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 9: Serverless Deep Learning](./)
-* Previous: [Explore more](09-explore-more.md)
+* Previous: [Explore more](../../../09-serverless/09-explore-more.md)

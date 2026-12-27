@@ -190,4 +190,4 @@ The deadline for submitting is 20 October 2021, 17:00 CET (Wednesday). After tha
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 6: Decision Trees and Ensemble Learning](./)
-* Previous: [Explore more](11-explore-more.md)
+* Previous: [Explore more](../../../06-trees/11-explore-more.md)

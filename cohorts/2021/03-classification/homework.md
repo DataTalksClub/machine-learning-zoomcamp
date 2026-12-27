@@ -114,4 +114,4 @@ The deadline for submitting is 27 September 2021, 17:00 CET. After that, the for
 
 * [Machine Learning Zoomcamp course](../)
 * [Session 3: Machine Learning for Classification](./)
-* Previous: [Explore more](14-explore-more.md)
+* Previous: [Explore more](../../../03-classification/14-explore-more.md)
