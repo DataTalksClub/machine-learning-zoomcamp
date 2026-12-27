@@ -45,3 +45,39 @@ instructors:
   - name: Alexey Grigorev
     url: https://linkedin.com/in/agrigorev
 weekly_commitment: Free. Plan for 10 to 15 hours a week during the cohort.
+syllabus:
+  - title: "Module 1: Introduction to Machine Learning"
+    slug: 01-intro
+    summary: "Frame supervised-learning problems, choose models, and set up a practical Python ML environment."
+  - title: "Module 2: Machine Learning for Regression"
+    slug: 02-regression
+    summary: "Prepare car-price data, train linear regression models, and evaluate them with RMSE."
+  - title: "Module 3: Machine Learning for Classification"
+    slug: 03-classification
+    summary: "Build a customer-churn classifier with exploratory analysis, feature selection, and logistic regression."
+  - title: "Module 4: Evaluation Metrics for Classification"
+    slug: 04-evaluation
+    summary: "Evaluate classifiers with confusion tables, precision, recall, ROC AUC, and cross-validation."
+  - title: "Module 5: Deploying Machine Learning Models"
+    slug: 05-deployment
+    summary: "Save a trained model and serve it through a FastAPI service in a reproducible Docker container."
+  - title: "Module 6: Decision Trees and Ensemble Learning"
+    slug: 06-trees
+    summary: "Model credit risk with decision trees, random forests, XGBoost, and parameter tuning."
+  - title: "Midterm Project"
+    project: midterm
+  - title: "Module 8: Neural Networks and Deep Learning"
+    slug: 08-deep-learning
+    summary: "Learn neural network theory with Keras, then train image classifiers in PyTorch with convolutional networks and transfer learning."
+  - title: "Module 9: Serverless Deep Learning"
+    slug: 09-serverless
+    summary: "Package a model with ONNX Runtime and deploy it to AWS Lambda in a Docker image."
+  - title: "Module 10: Kubernetes and TensorFlow Serving"
+    slug: 10-kubernetes
+    summary: "Deploy a model-serving API to a local Kubernetes cluster with kind and scale it with autoscaling."
+  - title: "Capstone Project 1"
+    project: capstone1
+    summary: "Build a larger end-to-end machine learning project after completing the course modules."
+  - title: "Capstone Project 2"
+    project: capstone2
+    summary: "Build an optional second capstone project."
